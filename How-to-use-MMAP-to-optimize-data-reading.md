@@ -1,5 +1,5 @@
 `STDIN` is a file in RAM. That's why you can use `STDIN_FILENO` to get access to the file.
-Now you can create a mapping this file in the virtual address space of the calling process using the `mmap` function.
+Now you can create a mapping to this file in the virtual address space of the calling process using the `mmap` function.
 
 C++:
 ```c++
