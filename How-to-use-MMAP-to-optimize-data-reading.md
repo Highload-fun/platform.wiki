@@ -10,7 +10,7 @@ Go:
     buffer, _ := syscall.Mmap(0, 0, BUFFER_SIZE, syscall.PROT_READ, syscall.MAP_PRIVATE | syscall.MAP_POPULATE)
 ```
 Rust:
-```rust
-    // ToDo: example
-```
+
+https://gist.github.com/stremin/89fb80a03808c8e1710d21512341adcd
+
 Also the Huge Pages feature is available. 
