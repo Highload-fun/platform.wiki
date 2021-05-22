@@ -1,9 +1,9 @@
 `STDIN` is a file in RAM. That's why you can use `STDIN_FILENO` to get access to the file.
 Now you can create a mapping this file in the virtual address space of the calling process using the `mmap` function.
 ```c++
-    // ToDo: example
+    char* buffer = (char*)mmap(0,BUFFER_SIZE,PROT_READ,MAP_PRIVATE | MAP_POPULATE,0,0);
 ```
 ```go
-    // ToDo: example
+    buffer, _ := syscall.Mmap(0, 0, BUFFER_SIZE, syscall.PROT_READ, syscall.MAP_PRIVATE | syscall.MAP_POPULATE)
 ```
 Also the Huge Pages feature is available. 
