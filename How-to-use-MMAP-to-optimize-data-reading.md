@@ -3,10 +3,16 @@ Now you can create a mapping to this file in the virtual address space of the ca
 
 C++:
 ```c++
-    char* buffer = (char*)mmap(0,BUFFER_SIZE,PROT_READ,MAP_PRIVATE | MAP_POPULATE,0,0);
+    #include <unistd.h>
+    #include <sys/mman.h>
+    ...
+    off_t fsize = lseek(0, 0, SEEK_END);
+    char* buffer = (char*)mmap(0, fsize, PROT_READ, MAP_PRIVATE | MAP_POPULATE, 0, 0);
 ```
 Go:
 ```go
+    f := os.NewFile(0, "stdin")
+    fsize, _ := f.Seek(0, os.SEEK_END)
     buffer, _ := syscall.Mmap(0, 0, BUFFER_SIZE, syscall.PROT_READ, syscall.MAP_PRIVATE | syscall.MAP_POPULATE)
 ```
 Rust:
