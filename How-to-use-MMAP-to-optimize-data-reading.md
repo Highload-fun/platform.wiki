@@ -13,7 +13,7 @@ Go:
 ```go
     f := os.NewFile(0, "stdin")
     fsize, _ := f.Seek(0, os.SEEK_END)
-    buffer, _ := syscall.Mmap(0, 0, fsize, syscall.PROT_READ, syscall.MAP_PRIVATE | syscall.MAP_POPULATE)
+    buffer, _ := syscall.Mmap(0, 0, int(fsize), syscall.PROT_READ, syscall.MAP_PRIVATE | syscall.MAP_POPULATE)
 ```
 Rust:
 
