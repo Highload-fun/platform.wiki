@@ -17,3 +17,4 @@ You are welcome to improve current pages and create your own.
 * [Johny's Software Lab](https://johnysswlab.com/)
 * [John McCalpin's blog](https://sites.utexas.edu/jdm4372/)
 * [Wojciech Muła](http://0x80.pl/)
+* [uops.info / uiCA papers](https://uops.info/paper.html)
