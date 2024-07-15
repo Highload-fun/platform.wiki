@@ -19,3 +19,4 @@ You are welcome to improve current pages and create your own.
 * [Wojciech Muła](http://0x80.pl/)
 * [uops.info / uiCA papers](https://uops.info/paper.html)
 * [Travis Downs's blog](https://travisdowns.github.io/)
+* [Intel optimization manual for Haswell](https://en.wikichip.org/w/images/a/a9/intel-ref-248966-027.pdf)
